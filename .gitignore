@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.codex/
+draft.json
+snapshots/
+
+# Machine-specific desktop launcher and original local delivery record.
+/local.codex.Drawboard.desktop
+/DELIVERY.md
